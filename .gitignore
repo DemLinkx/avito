@@ -1,0 +1,12 @@
+Данные_для_кандидатов/
+*.csv
+*.csv.tmp
+artifacts/
+*.safetensors
+*.pt
+*.bin
+1.txt
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
